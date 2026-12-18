@@ -15,18 +15,10 @@
 
 <div align="center">
 
-<a href="https://github.com/iamaadityam" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white" />
-</a>
-<a href="https://v0-aaditya-portfolio-v2.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Portfolio-6E57F7.svg?logo=vercel&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/malhotra-aaditya" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:malhotraaaditya1.m@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white)](https://github.com/iamaadityam)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6E57F7.svg?logo=vercel&logoColor=white)](https://v0-aaditya-portfolio-v2.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/malhotra-aaditya)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:malhotraaaditya1.m@gmail.com)
 
 </div>
 
