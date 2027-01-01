@@ -10,7 +10,7 @@
  
 - 🎓 **IIIT Delhi**: B.Tech in Computer Science & Applied Mathematics (CSAM), Class of 2030
 - 🚀 I build full-stack web apps, real-time tools and the occasional browser game
-- 🧩 Currently hacking on [**GLYCE**](https://github.com/iamaadityam/GLYCE), the storefront for a line of premium glass mousepads made in India
+- 🧩 Currently hacking on [**GLYCE**](https://github.com/iamaadityam/GLYCE-home), the storefront for a line of premium glass mousepads made in India
 - 📬 **malhotraaaditya1.m@gmail.com**
  
 <div align="center">
@@ -56,7 +56,7 @@
 > Browser-based multiplayer artillery game where players fire mathematical functions, with deterministic server simulation.  
 > `React` `TypeScript` `Socket.IO` `SQLite`
  
-### [GLYCE](https://github.com/iamaadityam/GLYCE)
+### [GLYCE](https://github.com/iamaadityam/GLYCE-home)
 > Storefront for GLYCE glass mousepads: a zero-dependency static site with scroll-driven product animations, a multi-step checkout (UPI, cards, cash on delivery) wired for Razorpay, and offline support as an installable PWA.  
 > `JavaScript` `HTML5` `CSS3` `PWA` `Razorpay`
  
